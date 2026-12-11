@@ -52,3 +52,9 @@ After each match finishes:
 
 ## Update log
 - 2026-12-11: Created separate 2026 databook with 25 supplied completed scorecards and this season-specific provisional rulebook. Match 26 preview leans MI Emirates; pending toss and XI.
+
+
+## Mandatory AI prediction standard
+All AI assistants and analysts using this repository must follow `UNIVERSAL_PREDICTION_PROTOCOL.md` and repository-wide `AGENTS.md` before making any match prediction. The protocol requires evidence-based review of recent form, H2H, batting, bowling, venue/pitch, toss, weather/dew, confirmed XI/player availability, and player-level Data Book statistics. Missing information must be disclosed; unsupported statistics must never be guessed. Forecast probabilities and confidence must reflect sample size and validation quality. No prediction may be described as guaranteed or perfect. Maintain forecast logs and evaluate with chronological out-of-sample backtesting.
+
+The protocol is the cross-chat/cross-AI source of truth. Model-specific instruction files (such as `CLAUDE.md`, `GEMINI.md`, and `.github/copilot-instructions.md`) point back to it.
